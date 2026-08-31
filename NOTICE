@@ -1,0 +1,27 @@
+usbasic — Python drivers for USB SHA-256 mining ASICs
+Copyright (C) 2026 Opticell Limited
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See LICENSE for the full text.
+
+--------------------------------------------------------------------------
+Attribution
+--------------------------------------------------------------------------
+
+The BM1384 and BM1387 protocol implementations in this project are ports of
+driver-gekko.c from cgminer, and are derived works of it. That includes the
+command sequences and framing, the 5-bit CRC (bmcrc), the PLL/frequency
+encodings, the chip initialisation and core-ramping order, and the task
+layouts.
+
+    cgminer — https://github.com/vthoang/cgminer
+    Copyright (C) Con Kolivas, Chris Savery, and cgminer contributors
+    Licensed under the GNU General Public License v3 or later
+
+Because this project is a derived work of GPL-3.0 software, it is distributed
+under the same licence. It cannot be relicensed under permissive terms.
+
+Files consulted during development (driver-gekko.c, usbutils.h, crc16.c) are
+not redistributed here; fetch them from the cgminer repository above.
